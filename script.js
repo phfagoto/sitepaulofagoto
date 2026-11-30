@@ -18,7 +18,9 @@
     // Para adicionar uma nova, copie uma linha inteira, cole abaixo e mude o nome e o link.
     // Não esqueça da vírgula no final da linha anterior!
     paginas: [
-      { nome: "Início", link: "index.html" }
+      { nome: "Início", link: "index.html" },
+      { nome: "Minhas Ferramentas", link: "ferramentas.html" } // Adicione esta linha
+    ],
       // Exemplo de como ficará no futuro:
       // ,{ nome: "Serviços", link: "servicos.html" }
       // ,{ nome: "Sobre", link: "sobre.html" }
@@ -255,4 +257,128 @@
     
     setTimeout(type, 1500);
   }
+  
+    /* ============================================================
+     LÓGICA DA PÁGINA "MINHAS FERRAMENTAS"
+     ============================================================ */
+  var toolsGrid = document.getElementById('tools-grid');
+  
+  if (toolsGrid) {
+    // ---------------------------------------------------------
+    // 🛠️ EDITE AQUI A SUA LISTA DE FERRAMENTAS
+    // Para adicionar uma nova, copie um bloco { ... } e cole abaixo.
+    // Não esqueça da vírgula entre os blocos!
+    // "foto": se não tiver foto, deixe as aspas vazias "".
+    // ---------------------------------------------------------
+    var minhasFerramentas = [
+      {
+        codigo: "F001",
+        nome: "Multímetro Digital",
+        descricao: "Utilizado para medir tensão, corrente e resistência em placas e componentes.",
+        foto: "" 
+      },
+      {
+        codigo: "F002",
+        nome: "Estação de Solda",
+        descricao: "Para soldagem e dessoldagem de componentes eletrônicos em placas-mãe.",
+        foto: ""
+      },
+      {
+        codigo: "F003",
+        nome: "Kit Chaves de Precisão",
+        descricao: "Conjunto de chaves para abrir notebooks, celulares e aparelhos eletrônicos.",
+        foto: ""
+      },
+      {
+        codigo: "F004",
+        nome: "Pen Drive Bootável",
+        descricao: "Unidade USB com ferramentas de diagnóstico, formatação e instalação de sistemas.",
+        foto: ""
+      },
+      {
+        codigo: "F005",
+        nome: "Alicate de Crimpagem",
+        descricao: "Para montagem de cabos de rede (RJ45) e cabos de telefonia.",
+        foto: ""
+      }
+    ];
+
+    // Imagem padrão caso a ferramenta não tenha foto
+    var defaultImage = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2338bdf8' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z'/%3E%3C/svg%3E";
+
+    var searchInput = document.getElementById('search-tool');
+    var lightbox = document.getElementById('tool-lightbox');
+    var lightboxImg = document.getElementById('lightbox-img');
+    var lightboxClose = document.getElementById('lightbox-close');
+
+    // Função que desenha os cards na tela
+    function renderTools(filter) {
+      toolsGrid.innerHTML = '';
+      var filteredTools = minhasFerramentas.filter(function(tool) {
+        var searchTerm = filter.toLowerCase();
+        return tool.nome.toLowerCase().includes(searchTerm) || 
+               tool.codigo.toLowerCase().includes(searchTerm);
+      });
+
+      if (filteredTools.length === 0) {
+        toolsGrid.innerHTML = '<p class="no-results">Nenhuma ferramenta encontrada com esse termo.</p>';
+        return;
+      }
+
+      filteredTools.forEach(function(tool) {
+        var imageUrl = tool.foto ? tool.foto : defaultImage;
+        
+        var card = document.createElement('div');
+        card.className = 'tool-card';
+        
+        card.innerHTML = `
+          <div class="tool-image-wrapper" data-img="${imageUrl}">
+            <img src="${imageUrl}" alt="${tool.nome}" class="tool-image" loading="lazy">
+          </div>
+          <div class="tool-info">
+            <span class="tool-code">${tool.codigo}</span>
+            <h3 class="tool-name">${tool.nome}</h3>
+            <p class="tool-desc">${tool.descricao}</p>
+          </div>
+        `;
+        
+        // Adiciona o evento de clique na imagem para abrir o lightbox
+        var imgWrapper = card.querySelector('.tool-image-wrapper');
+        imgWrapper.addEventListener('click', function() {
+          var imgSrc = this.getAttribute('data-img');
+          lightboxImg.src = imgSrc;
+          lightbox.classList.add('active');
+          lightbox.setAttribute('aria-hidden', 'false');
+        });
+
+        toolsGrid.appendChild(card);
+      });
+    }
+
+    // Inicializa a página com todas as ferramentas
+    renderTools('');
+
+    // Evento de digitação na barra de busca
+    if (searchInput) {
+      searchInput.addEventListener('input', function() {
+        renderTools(this.value);
+      });
+    }
+
+    // Fecha o lightbox ao clicar no "X" ou fora da imagem
+    if (lightbox) {
+      lightboxClose.addEventListener('click', function() {
+        lightbox.classList.remove('active');
+        lightbox.setAttribute('aria-hidden', 'true');
+      });
+
+      lightbox.addEventListener('click', function(e) {
+        if (e.target === lightbox) {
+          lightbox.classList.remove('active');
+          lightbox.setAttribute('aria-hidden', 'true');
+        }
+      });
+    }
+  }
+  
 })();

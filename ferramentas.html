@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minhas Ferramentas | Paulo Fagoto</title>
+  <meta name="description" content="Conheça as ferramentas e equipamentos que utilizo nos meus serviços de técnico em informática." />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <header id="global-header"></header>
+
+  <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+  <div class="grid-lines" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="particles" id="particles" aria-hidden="true"></div>
+
+  <main class="stage" role="main" style="max-width: 900px;">
+    <article class="panel" style="padding: 60px 40px;">
+      
+      <span class="corner tl" aria-hidden="true"></span>
+      <span class="corner tr" aria-hidden="true"></span>
+      <span class="corner bl" aria-hidden="true"></span>
+      <span class="corner br" aria-hidden="true"></span>
+
+      <h1 class="name" style="font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 10px;">Minhas <em>Ferramentas</em></h1>
+      
+      <div class="ornament" aria-hidden="true" style="margin-bottom: 30px;">
+        <span class="line"></span>
+        <span class="diamond"></span>
+        <span class="line"></span>
+      </div>
+
+      <!-- Barra de Busca -->
+      <div class="search-container">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="search-tool" class="search-input" placeholder="Buscar por nome ou código (ex: Multímetro ou F001)..." />
+      </div>
+
+      <!-- Grid de Ferramentas (Preenchido pelo JS) -->
+      <div id="tools-grid" class="tools-grid"></div>
+
+    </article>
+  </main>
+
+  <footer id="global-footer"></footer>
+
+  <!-- Lightbox (Visualizador de Imagem Ampliada) -->
+  <div class="lightbox" id="tool-lightbox" aria-hidden="true">
+    <span class="lightbox-close" id="lightbox-close">&times;</span>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="Imagem ampliada da ferramenta" />
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
