@@ -19,7 +19,7 @@
     // Não esqueça da vírgula no final da linha anterior!
     paginas: [
       { nome: "Início", link: "index.html" },
-      { nome: "Minhas Ferramentas", link: "ferramentas.html" }
+      { nome: "Ferramentas", link: "ferramentas.html" }
       // Exemplo de como ficará no futuro:
       // ,{ nome: "Serviços", link: "servicos.html" }
       // ,{ nome: "Sobre", link: "sobre.html" }
@@ -276,30 +276,6 @@
         descricao: "Utilizado para medir tensão, corrente e resistência em placas e componentes.",
         foto: "" 
       },
-      {
-        codigo: "F002",
-        nome: "Estação de Solda",
-        descricao: "Para soldagem e dessoldagem de componentes eletrônicos em placas-mãe.",
-        foto: ""
-      },
-      {
-        codigo: "F003",
-        nome: "Kit Chaves de Precisão",
-        descricao: "Conjunto de chaves para abrir notebooks, celulares e aparelhos eletrônicos.",
-        foto: ""
-      },
-      {
-        codigo: "F004",
-        nome: "Pen Drive Bootável",
-        descricao: "Unidade USB com ferramentas de diagnóstico, formatação e instalação de sistemas.",
-        foto: ""
-      },
-      {
-        codigo: "F005",
-        nome: "Alicate de Crimpagem",
-        descricao: "Para montagem de cabos de rede (RJ45) e cabos de telefonia.",
-        foto: ""
-      }
     ];
 
     // Imagem padrão caso a ferramenta não tenha foto
