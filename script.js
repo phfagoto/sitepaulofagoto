@@ -19,8 +19,7 @@
     // Não esqueça da vírgula no final da linha anterior!
     paginas: [
       { nome: "Início", link: "index.html" },
-      { nome: "Minhas Ferramentas", link: "ferramentas.html" } // Adicione esta linha
-    ],
+      { nome: "Minhas Ferramentas", link: "ferramentas.html" }
       // Exemplo de como ficará no futuro:
       // ,{ nome: "Serviços", link: "servicos.html" }
       // ,{ nome: "Sobre", link: "sobre.html" }
