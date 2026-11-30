@@ -271,9 +271,15 @@
     // ---------------------------------------------------------
     var minhasFerramentas = [
       {
-        codigo: "F001",
-        nome: "Multímetro Digital",
-        descricao: "Utilizado para medir tensão, corrente e resistência em placas e componentes.",
+        codigo: "A01",
+        nome: "Pen Drive Windows 11",
+        descricao: "Pen dive montado no Rufus em GPT/UEFI sem os requisitos.",
+        foto: "https://i.imgur.com/2goljin.jpeg" 
+      },
+	  {
+        codigo: "A02",
+        nome: "Em Breve",
+        descricao: "Em Breve",
         foto: "" 
       },
     ];
