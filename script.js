@@ -273,14 +273,14 @@
       {
         codigo: "A01",
         nome: "Pen Drive Windows 11",
-        descricao: "Pen dive montado no Rufus em GPT/UEFI sem os requisitos.",
+        descricao: "Pen Drive montado no Rufus em GPT/UEFI sem os requisitos.",
         foto: "https://i.imgur.com/2goljin.jpeg" 
       },
 	  {
         codigo: "A02",
-        nome: "Em Breve",
-        descricao: "Em Breve",
-        foto: "" 
+        nome: "Pen Drive Windows 11 com TPM 2.0 e Office 365",
+        descricao: "Pen Drive montado no Rufus com TPM 2.0 ativado, secure boot e 4GB+ de ram, apenas removida a exigência da conta Microsoft. Tem também em seu interior o Microsoft Office 365 em Português Brasil.",
+        foto: "https://i.imgur.com/DPnlGGV.jpeg" 
       },
     ];
 
