@@ -282,6 +282,12 @@
         descricao: "Pen Drive montado no Rufus com TPM 2.0 ativado, secure boot e 4GB+ de ram, apenas removida a exigência da conta Microsoft. Tem também em seu interior o Microsoft Office 365 em Português Brasil.",
         foto: "https://i.imgur.com/DPnlGGV.jpeg" 
       },
+	  {
+        codigo: "A03",
+        nome: "Pen Drive Windows 10 e 11 MBR (ventoy)",
+        descricao: "Pen Drive montado no Ventoy em MBR com Windows 10 x64 e 11 para formatar computador antigo",
+        foto: "https://i.imgur.com/bUfv3gq.jpeg" 
+      },
     ];
 
     // Imagem padrão caso a ferramenta não tenha foto
