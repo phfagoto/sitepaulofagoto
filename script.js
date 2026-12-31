@@ -307,6 +307,11 @@
         nome: "Espátula / Paleta Yaxun",
         descricao: "Paleta/Espátula para abrir notebook",
       },
+	  {
+        codigo: "A08",
+        nome: "Pasta Térmica Tapcamp",
+        descricao: "Pasta térmica prata básica",
+      },
     ];
 
     var searchInput = document.getElementById('search-tool');
