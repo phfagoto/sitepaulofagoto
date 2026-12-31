@@ -292,6 +292,11 @@
         nome: "Pen drive Windows 10 GPT",
         descricao: "Pen Drive montado no Rufus em GPT/UEFI.",
       },
+	  {
+        codigo: "A05",
+        nome: "Testador Usb Digital Voltímetro",
+        descricao: "Testar USB se está funcionando",
+      },
     ];
 
     var searchInput = document.getElementById('search-tool');
