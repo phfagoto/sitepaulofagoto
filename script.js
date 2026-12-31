@@ -276,29 +276,20 @@
         codigo: "A01",
         nome: "Pen Drive Windows 11",
         descricao: "Pen Drive montado no Rufus em GPT/UEFI sem os requisitos.",
-        foto: "https://i.imgur.com/2goljin.jpeg" 
       },
 	  {
         codigo: "A02",
         nome: "Pen Drive Windows 11 com TPM 2.0 e Office 365",
         descricao: "Pen Drive montado no Rufus com TPM 2.0 ativado, secure boot e 4GB+ de ram, apenas removida a exigência da conta Microsoft. Tem também em seu interior o Microsoft Office 365 em Português Brasil.",
-        foto: "https://i.imgur.com/DPnlGGV.jpeg" 
       },
 	  {
         codigo: "A03",
         nome: "Pen Drive Windows 10 e 11 MBR (ventoy)",
         descricao: "Pen Drive montado no Ventoy em MBR com Windows 10 x64 e 11 para formatar computador antigo",
-        foto: "https://i.imgur.com/bUfv3gq.jpeg" 
       },
     ];
 
-    // Imagem padrão caso a ferramenta não tenha foto
-    var defaultImage = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2338bdf8' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z'/%3E%3C/svg%3E";
-
     var searchInput = document.getElementById('search-tool');
-    var lightbox = document.getElementById('tool-lightbox');
-    var lightboxImg = document.getElementById('lightbox-img');
-    var lightboxClose = document.getElementById('lightbox-close');
 
     // Função que desenha os cards na tela
     function renderTools(filter) {
@@ -315,30 +306,16 @@
       }
 
       filteredTools.forEach(function(tool) {
-        var imageUrl = tool.foto ? tool.foto : defaultImage;
-        
         var card = document.createElement('div');
         card.className = 'tool-card';
         
         card.innerHTML = `
-          <div class="tool-image-wrapper" data-img="${imageUrl}">
-            <img src="${imageUrl}" alt="${tool.nome}" class="tool-image" loading="lazy">
-          </div>
           <div class="tool-info">
             <span class="tool-code">${tool.codigo}</span>
             <h3 class="tool-name">${tool.nome}</h3>
             <p class="tool-desc">${tool.descricao}</p>
           </div>
         `;
-        
-        // Adiciona o evento de clique na imagem para abrir o lightbox
-        var imgWrapper = card.querySelector('.tool-image-wrapper');
-        imgWrapper.addEventListener('click', function() {
-          var imgSrc = this.getAttribute('data-img');
-          lightboxImg.src = imgSrc;
-          lightbox.classList.add('active');
-          lightbox.setAttribute('aria-hidden', 'false');
-        });
 
         toolsGrid.appendChild(card);
       });
@@ -354,20 +331,7 @@
       });
     }
 
-    // Fecha o lightbox ao clicar no "X" ou fora da imagem
-    if (lightbox) {
-      lightboxClose.addEventListener('click', function() {
-        lightbox.classList.remove('active');
-        lightbox.setAttribute('aria-hidden', 'true');
-      });
-
-      lightbox.addEventListener('click', function(e) {
-        if (e.target === lightbox) {
-          lightbox.classList.remove('active');
-          lightbox.setAttribute('aria-hidden', 'true');
-        }
-      });
-    }
+    // Lightbox removido — página de ferramentas agora é só texto
   }
   
 })();
