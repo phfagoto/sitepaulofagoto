@@ -218,12 +218,13 @@
   var typingText = document.getElementById('typing-text');
   if (typingText && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     var frases = [
-      "Manutenção de Computadores",
+      "Manutenção e conserto de notebooks em Valinhos/SP.",
       "Formatação Windows 10 e 11.",
-      "Troca de Tela, Teclado, Conector de Notebook.",
-	  "Reparo de Carcaça, Dobradiça.",
+      "Troca de tela, teclado e conector de notebook.",
+	  "Reparo de carcaça e dobradiça.",
       "Instalação de programas e impressoras.",
-      "Desenvolvimento de Sites e Suporte Remoto."
+      "Visita técnica para computadores de mesa.",
+      "Desenvolvimento de sites e suporte remoto."
     ];
     var fraseIndex = 0;
     var charIndex = 0;
