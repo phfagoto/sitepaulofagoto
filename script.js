@@ -302,6 +302,11 @@
         nome: "Pinça Anti-Estática",
         descricao: "Pinça anti-estática Yaxun",
       },
+	  {
+        codigo: "A07",
+        nome: "Espátula / Paleta Yaxun",
+        descricao: "Paleta/Espátula para abrir notebook",
+      },
     ];
 
     var searchInput = document.getElementById('search-tool');
