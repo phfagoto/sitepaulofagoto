@@ -312,6 +312,11 @@
         nome: "Pasta Térmica Tapcamp",
         descricao: "Pasta térmica prata básica",
       },
+	  {
+        codigo: "A09",
+        nome: "Retífica Portátil Exbom",
+        descricao: "Micro Retífica Portátil Exbom PRO-RP2076",
+      },
     ];
 
     var searchInput = document.getElementById('search-tool');
