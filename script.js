@@ -317,6 +317,11 @@
         nome: "Retífica Portátil Exbom",
         descricao: "Micro Retífica Portátil Exbom PRO-RP2076",
       },
+	  {
+        codigo: "A10",
+        nome: "Placa de Vídeo Geforce G210",
+        descricao: "Placa De Vídeo Vxpro Geforce G210 1gb Ddr3 Hdmi Vga Dvi",
+      },
     ];
 
     var searchInput = document.getElementById('search-tool');
