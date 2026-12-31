@@ -322,6 +322,11 @@
         nome: "Placa de Vídeo Geforce G210",
         descricao: "Placa De Vídeo Vxpro Geforce G210 1gb Ddr3 Hdmi Vga Dvi",
       },
+	  {
+        codigo: "A11",
+        nome: "Case para HD Externo Exbom",
+        descricao: "Case para HD Externo 3.0, Exbom",
+      },
     ];
 
     var searchInput = document.getElementById('search-tool');
