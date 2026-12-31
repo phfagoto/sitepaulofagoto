@@ -327,6 +327,11 @@
         nome: "Case para HD Externo Exbom",
         descricao: "Case para HD Externo 3.0, Exbom",
       },
+	  {
+        codigo: "A12",
+        nome: "Case SSD M.2 Nvme",
+        descricao: "Case Ssd M.2 Nvme X-drive Usb 3.0 Prata Compatível Até 4tb",
+      },
     ];
 
     var searchInput = document.getElementById('search-tool');
