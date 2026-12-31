@@ -274,18 +274,23 @@
     var minhasFerramentas = [
       {
         codigo: "A01",
-        nome: "Pen Drive Windows 11",
+        nome: "Pen drive Windows 11",
         descricao: "Pen Drive montado no Rufus em GPT/UEFI sem os requisitos.",
       },
 	  {
         codigo: "A02",
-        nome: "Pen Drive Windows 11 com TPM 2.0 e Office 365",
+        nome: "Pen drive Windows 11 com TPM 2.0 e Office 365",
         descricao: "Pen Drive montado no Rufus com TPM 2.0, sem exigência Microsoft + Office 365 pt/br.",
       },
 	  {
         codigo: "A03",
-        nome: "Pen Drive Windows 10 e 11 MBR",
+        nome: "Pen drive Windows 10 e 11 MBR",
         descricao: "Pen Drive montado no Ventoy em MBR com Windows 10 x64 e 11.",
+      },
+	  {
+        codigo: "A04",
+        nome: "Pen drive Windows 10 GPT",
+        descricao: "Pen Drive montado no Rufus em GPT/UEFI.",
       },
     ];
 
