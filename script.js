@@ -284,7 +284,7 @@
       },
 	  {
         codigo: "A03",
-        nome: "Pen Drive Windows 10 e 11 MBR (ventoy)",
+        nome: "Pen Drive Windows 10 e 11 MBR",
         descricao: "Pen Drive montado no Ventoy em MBR com Windows 10 x64 e 11.",
       },
     ];
