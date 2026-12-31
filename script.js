@@ -218,9 +218,10 @@
   var typingText = document.getElementById('typing-text');
   if (typingText && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     var frases = [
-      "Visita Técnica em Valinhos e Vinhedo/SP.",
-      "Formatação de Notebook e PC a domicílio.",
-      "Formatação para o Windows 10 e 11.",
+      "Manutenção de Computadores",
+      "Formatação Windows 10 e 11.",
+      "Troca de Tela, Teclado, Conector de Notebook.",
+	  "Reparo de Carcaça, Dobradiça.",
       "Instalação de programas e impressoras.",
       "Desenvolvimento de Sites e Suporte Remoto."
     ];
