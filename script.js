@@ -18,8 +18,7 @@
     // Para adicionar uma nova, copie uma linha inteira, cole abaixo e mude o nome e o link.
     // Não esqueça da vírgula no final da linha anterior!
     paginas: [
-      { nome: "Início", link: "index.html" },
-      { nome: "Ferramentas", link: "ferramentas.html" }
+      { nome: "Início", link: "index.html" }
       // Exemplo de como ficará no futuro:
       // ,{ nome: "Serviços", link: "servicos.html" }
       // ,{ nome: "Sobre", link: "sobre.html" }
@@ -258,125 +257,5 @@
     
     setTimeout(type, 1500);
   }
-  
-    /* ============================================================
-     LÓGICA DA PÁGINA "MINHAS FERRAMENTAS"
-     ============================================================ */
-  var toolsGrid = document.getElementById('tools-grid');
-  
-  if (toolsGrid) {
-    // ---------------------------------------------------------
-    // 🛠️ EDITE AQUI A SUA LISTA DE FERRAMENTAS
-    // Para adicionar uma nova, copie um bloco { ... } e cole abaixo.
-    // Não esqueça da vírgula entre os blocos!
-    // "foto": se não tiver foto, deixe as aspas vazias "".
-    // ---------------------------------------------------------
-    var minhasFerramentas = [
-      {
-        codigo: "A01",
-        nome: "Pen drive Windows 11",
-        descricao: "Pen Drive montado no Rufus em GPT/UEFI sem os requisitos.",
-      },
-	  {
-        codigo: "A02",
-        nome: "Pen drive Windows 11 com TPM 2.0 e Office 365",
-        descricao: "Pen Drive montado no Rufus com TPM 2.0, sem exigência Microsoft + Office 365 pt/br.",
-      },
-	  {
-        codigo: "A03",
-        nome: "Pen drive Windows 10 e 11 MBR",
-        descricao: "Pen Drive montado no Ventoy em MBR com Windows 10 x64 e 11.",
-      },
-	  {
-        codigo: "A04",
-        nome: "Pen drive Windows 10 GPT",
-        descricao: "Pen Drive montado no Rufus em GPT/UEFI.",
-      },
-	  {
-        codigo: "A05",
-        nome: "Testador Usb Digital Voltímetro",
-        descricao: "Testar USB se está funcionando",
-      },
-	  {
-        codigo: "A06",
-        nome: "Pinça Anti-Estática",
-        descricao: "Pinça anti-estática Yaxun",
-      },
-	  {
-        codigo: "A07",
-        nome: "Espátula / Paleta Yaxun",
-        descricao: "Paleta/Espátula para abrir notebook",
-      },
-	  {
-        codigo: "A08",
-        nome: "Pasta Térmica Tapcamp",
-        descricao: "Pasta térmica prata básica",
-      },
-	  {
-        codigo: "A09",
-        nome: "Retífica Portátil Exbom",
-        descricao: "Micro Retífica Portátil Exbom PRO-RP2076",
-      },
-	  {
-        codigo: "A10",
-        nome: "Placa de Vídeo Geforce G210",
-        descricao: "Placa De Vídeo Vxpro Geforce G210 1gb Ddr3 Hdmi Vga Dvi",
-      },
-	  {
-        codigo: "A11",
-        nome: "Case para HD Externo Exbom",
-        descricao: "Case para HD Externo 3.0, Exbom",
-      },
-	  {
-        codigo: "A12",
-        nome: "Case SSD M.2 Nvme",
-        descricao: "Case Ssd M.2 Nvme X-drive Usb 3.0 Prata Compatível Até 4tb",
-      },
-    ];
 
-    var searchInput = document.getElementById('search-tool');
-
-    // Função que desenha os cards na tela
-    function renderTools(filter) {
-      toolsGrid.innerHTML = '';
-      var filteredTools = minhasFerramentas.filter(function(tool) {
-        var searchTerm = filter.toLowerCase();
-        return tool.nome.toLowerCase().includes(searchTerm) || 
-               tool.codigo.toLowerCase().includes(searchTerm);
-      });
-
-      if (filteredTools.length === 0) {
-        toolsGrid.innerHTML = '<p class="no-results">Nenhuma ferramenta encontrada com esse termo.</p>';
-        return;
-      }
-
-      filteredTools.forEach(function(tool) {
-        var card = document.createElement('div');
-        card.className = 'tool-card';
-        
-        card.innerHTML = `
-          <div class="tool-info">
-            <span class="tool-code">${tool.codigo}</span>
-            <h3 class="tool-name">${tool.nome}</h3>
-            <p class="tool-desc">${tool.descricao}</p>
-          </div>
-        `;
-
-        toolsGrid.appendChild(card);
-      });
-    }
-
-    // Inicializa a página com todas as ferramentas
-    renderTools('');
-
-    // Evento de digitação na barra de busca
-    if (searchInput) {
-      searchInput.addEventListener('input', function() {
-        renderTools(this.value);
-      });
-    }
-
-    // Lightbox removido — página de ferramentas agora é só texto
-  }
-  
 })();
