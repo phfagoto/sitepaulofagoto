@@ -297,6 +297,11 @@
         nome: "Testador Usb Digital Voltímetro",
         descricao: "Testar USB se está funcionando",
       },
+	  {
+        codigo: "A06",
+        nome: "Pinça Anti-Estática",
+        descricao: "Pinça anti-estática Yaxun",
+      },
     ];
 
     var searchInput = document.getElementById('search-tool');
